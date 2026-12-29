@@ -1,0 +1,75 @@
+
+{
+  "suppliers": [
+    {
+      "supplier_id": "SUP001",
+      "supplier_name": "Kaithari Cotton Wear",
+      "email": "kaithari@gmail.com",
+      "phone": "9876543210",
+      "city": "Erode"
+    },
+    {
+      "supplier_id": "SUP002",
+      "supplier_name": "Ponni Weaves",
+      "email": "ponni@gmail.com",
+      "phone": "9876543211",
+      "city": "Bhavani"
+    },
+    {
+      "supplier_id": "SUP003",
+      "supplier_name": "Sri Textiles",
+      "email": "sri.textiles",
+      "phone": "9876543212",
+      "city": "Coimbatore"
+    },
+    {
+      "supplier_id": "SUP004",
+      "supplier_name": "",
+      "email": "abc@gmail.com",
+      "phone": "9876543213",
+      "city": "Chennai"
+    },
+    {
+      "supplier_id": "SUP005",
+      "supplier_name": "Royal Fabrics",
+      "email": "royal@gmail.com",
+      "phone": "98765",
+      "city": "Madurai"
+    },
+    {
+      "supplier_id": "SUP006",
+      "supplier_name": "Green Cotton",
+      "email": "green@gmail.com",
+      "phone": "9876543214",
+      "city": ""
+    },
+    {
+      "supplier_id": "SUP007",
+      "supplier_name": "Kumar Textiles",
+      "email": "kumar@gmail.com",
+      "phone": "9876543215",
+      "city": "Salem"
+    },
+    {
+      "supplier_id": "SUP008",
+      "supplier_name": "ABC Garments",
+      "email": "abc.garments@gmail.com",
+      "phone": "123456789",
+      "city": "Tiruppur"
+    },
+    {
+      "supplier_id": "SUP002",
+      "supplier_name": "Ponni Weaves",
+      "email": "ponni@gmail.com",
+      "phone": "9876543211",
+      "city": "Bhavani"
+    },
+    {
+      "supplier_id": "SUP010",
+      "supplier_name": "Modern Mills",
+      "email": "modern@gmail.com",
+      "phone": "9876543216",
+      "city": "Coimbatore"
+    }
+  ]
+}
